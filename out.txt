@@ -1,0 +1,5 @@
+[CMD] gcc -o main main.c
+[CMD] ./main
+[LOG] get_min_max(&nums, top, bot) took 18905.000000ns
+top: 52416072
+bot: 21901376
